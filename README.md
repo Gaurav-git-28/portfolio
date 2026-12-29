@@ -1,6 +1,6 @@
 # Gaurav Nishad's portfolio
 
-Live at <https://gaurav-git-28.github.io>.
+Live at <https://gaurav-git-28.github.io/portfolio/>.
 
 Plain HTML, CSS and JavaScript, with no build step. Open `index.html` in a browser to preview it.
 

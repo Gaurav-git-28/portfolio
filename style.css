@@ -183,6 +183,7 @@ article ul{margin-top:20px}
 .wins li{padding:20px;border-radius:24px;background:var(--card);box-shadow:0 12px 26px -18px #1c2b4a80;transition:transform .3s}
 .wins li:hover{transform:translateY(-6px)}
 .wins li:hover i{animation:wiggle .5s}
+.wins li:last-child:nth-child(odd){grid-column:1/-1}
 .wins i{margin-bottom:12px}
 .wins b{line-height:1.300}
 .wins li:nth-child(2) i{--f:#a9dcf0}.wins li:nth-child(3) i{--f:#8fe0c2}.wins li:nth-child(4) i{--f:#ff9d92}.wins li:nth-child(5) i{--f:#a9dcf0}.wins li:nth-child(6) i{--f:#8fe0c2}
